@@ -1,4 +1,4 @@
-package com.emad_magdy_store.controllers;
+package com.spring_store.controllers;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;

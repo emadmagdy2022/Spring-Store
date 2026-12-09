@@ -1,4 +1,4 @@
-package com.emad_magdy_store.entities;
+package com.spring_store.entities;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

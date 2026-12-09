@@ -1,6 +1,6 @@
-package com.emad_magdy_store;
+package com.spring_store;
 
-import com.emad_magdy_store.entities.Product;
+import com.spring_store.entities.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface ProductRepository extends JpaRepository<Product, Long> {

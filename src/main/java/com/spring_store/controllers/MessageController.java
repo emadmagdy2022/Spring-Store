@@ -1,6 +1,6 @@
-package com.emad_magdy_store.controllers;
+package com.spring_store.controllers;
 
-import com.emad_magdy_store.entities.Message;
+import com.spring_store.entities.Message;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 

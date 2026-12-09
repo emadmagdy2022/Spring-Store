@@ -1,4 +1,4 @@
-package com.emad_magdy_store;
+package com.spring_store;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

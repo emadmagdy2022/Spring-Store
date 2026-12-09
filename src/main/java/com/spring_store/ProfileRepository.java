@@ -1,6 +1,6 @@
-package com.emad_magdy_store;
+package com.spring_store;
 
-import com.emad_magdy_store.entities.Profile;
+import com.spring_store.entities.Profile;
 import org.springframework.data.repository.CrudRepository;
 
 public interface ProfileRepository extends CrudRepository<Profile, Long> {

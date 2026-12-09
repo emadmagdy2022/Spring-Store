@@ -1,6 +1,6 @@
-package com.emad_magdy_store;
+package com.spring_store;
 
-import com.emad_magdy_store.entities.Address;
+import com.spring_store.entities.Address;
 import org.springframework.data.repository.CrudRepository;
 
 public interface AddressRepository extends CrudRepository<Address, Long> {
