@@ -78,11 +78,19 @@ mvn clean install
 
 ### Run the Application
 
+Start the local MySQL database first (Docker Desktop must be running):
+
+```bash
+docker compose up -d
+```
+
+Then start Spring Boot:
+
 ```bash
 ./mvnw spring-boot:run
 ```
 
-API will be available at `http://localhost:8080`
+Flyway creates the schema and inserts two demo users on the first run. The API will be available at `http://localhost:8080`; view them at `http://localhost:8080/users`. The MySQL data is stored in a Docker volume and remains between restarts.
 
 ---
 
