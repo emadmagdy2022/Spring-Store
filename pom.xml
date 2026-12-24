@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.emad.magdy</groupId>
-    <artifactId>spring-store-api</artifactId>
+    <artifactId>spring-store-v2</artifactId>
     <version>1.0.0-SNAPSHOT</version>
-    <name>Spring Store API</name>
-    <description>A Spring Boot REST API for E-commerce - Portfolio Project by Emad Magdy</description>
+    <name>Spring Store V2</name>
+    <description>Spring Store V2 Spring Boot application</description>
     <url>https://github.com/EmadMagdy/spring-api-starter</url>
     <licenses>
         <license>
