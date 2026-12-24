@@ -1,10 +1,8 @@
 package com.spring_store.repositories;
 
 import com.spring_store.entities.Product;
-import org.springframework.data.jpa.repository.Modifying;
-import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
-import org.springframework.data.jpa.repository.Query;
+import jakarta.persistence.Entity;
+import org.springframework.data.jpa.repository.*;
 import org.springframework.data.repository.query.Param;
 
 import java.math.BigDecimal;
@@ -21,4 +19,10 @@ public interface ProductRepository extends JpaRepository<Product, Long>, JpaSpec
     List<Product> findProductsByCriteria(@Param("name") String name,
                                          @Param("minPrice") BigDecimal minPrice,
                                          @Param("maxPrice") BigDecimal maxPrice);
+    @EntityGraph(attributePaths = "category")
+    List<Product> findByCategory_Id(byte categoryId);
+
+    @EntityGraph(attributePaths = "category")
+    @Query("SELECT p FROM Product p ")
+    List<Product> findAllWithCategory();
 }
