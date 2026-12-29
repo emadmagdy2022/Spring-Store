@@ -9,6 +9,9 @@ import org.springframework.data.repository.query.Param;
 import java.util.List;
 
 public interface UserRepository extends JpaRepository<User, Long> {
+
+    boolean existsByEmail(String email);
+
     @EntityGraph(attributePaths = "addresses")
     @Query("select u from User u")
     List<User> findAllWithTags();
